@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-11-29T02:31:02.275519+00:00",
+    "updatedAt": "2026-11-29T11:01:32.943611+00:00",
     "quote": {
-        "id": "41e25802-a031-800c-a649-d8f21473453c",
-        "text": "Solo que mi casa era inc urable",
-        "display": "“Solo que mi casa era inc urable”",
-        "fontSize": 18,
-        "page": 203,
-        "pageDisplay": "Pág. 203",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "42125802-a031-80d6-a874-c65210e3b111",
+        "text": "El ataúd descollaba entre la blancura nívea de flores, la sombra negra de algo que no estaba allí",
+        "display": "“El ataúd descollaba entre la\nblancura nívea de flores, la\nsombra negra de algo que no\nestaba allí”",
+        "fontSize": 16,
+        "page": 309,
+        "pageDisplay": "Pág. 309",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 6,
