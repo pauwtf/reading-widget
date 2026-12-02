@@ -1,42 +1,42 @@
 {
-    "bookId": "3a025802-a031-8048-84bf-d9cc60c928ae",
-    "title": "La Campana de Cristal",
-    "titleDisplay": "La Campana\nde Cristal",
-    "author": "Sylvia Plath",
-    "displayAuthor": "— Sylvia Plath",
-    "genre": "Drama",
-    "displayGenre": "Drama",
-    "cover": "https://covers.openlibrary.org/b/id/15227278-L.jpg",
-    "currentPage": 311,
-    "totalPages": 311,
-    "progress": 100,
-    "progressValue": 1.0,
+    "bookId": "41e25802-a031-80ba-a58f-d19a573ad839",
+    "title": "Pronunciare sus Nombres",
+    "titleDisplay": "Pronunciare\nsus Nombres",
+    "author": "Tamara Trottner",
+    "displayAuthor": "— Tamara Trottner",
+    "genre": "Histórica",
+    "displayGenre": "Histórica",
+    "cover": "",
+    "currentPage": 53,
+    "totalPages": 246,
+    "progress": 22,
+    "progressValue": 0.22,
     "reading": {
-        "pagesRead": 311,
-        "pagesRemaining": 0,
-        "percentagePerPage": 0.32,
-        "isFinished": true
+        "pagesRead": 53,
+        "pagesRemaining": 193,
+        "percentagePerPage": 0.41,
+        "isFinished": false
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 311 de 311",
-        "progressText": "100%",
-        "progressBar": "██████████",
-        "status": "Terminado"
+        "pageText": "Página 53 de 246",
+        "progressText": "22%",
+        "progressBar": "██░░░░░░░░",
+        "status": "Leyendo"
     },
-    "updatedAt": "2026-12-01T12:20:43.293855+00:00",
+    "updatedAt": "2026-12-02T11:10:14.592422+00:00",
     "quote": {
-        "id": "3fd25802-a031-800d-9412-fc6b1a1f5213",
-        "text": "El problema era que siempre había sido una inepta, solo que no me había parado a pensarlo",
-        "display": "“El problema era que siempre había\nsido una inepta, solo que no me\nhabía parado a pensarlo”",
-        "fontSize": 17,
-        "page": 102,
-        "pageDisplay": "Pág. 102",
-        "favorite": true,
-        "favoriteIcon": "♥"
+        "id": "42725802-a031-80bf-9743-e0989b12b31a",
+        "text": "La muerte resulta contundente cuando se vuelve ausencia de lo cotidiano y de los momentos que añoras seguir compartiendo",
+        "display": "“La muerte resulta contundente\ncuando se vuelve ausencia de lo\ncotidiano y de los momentos que\nañoras seguir compartiendo”",
+        "fontSize": 16,
+        "page": 18,
+        "pageDisplay": "Pág. 18",
+        "favorite": false,
+        "favoriteIcon": ""
     },
     "quoteStats": {
-        "total": 6,
-        "favorites": 4
+        "total": 1,
+        "favorites": 0
     }
 }
