@@ -7,36 +7,36 @@
     "genre": "Histórica",
     "displayGenre": "Histórica",
     "cover": "",
-    "currentPage": 53,
+    "currentPage": 97,
     "totalPages": 246,
-    "progress": 22,
-    "progressValue": 0.22,
+    "progress": 39,
+    "progressValue": 0.39,
     "reading": {
-        "pagesRead": 53,
-        "pagesRemaining": 193,
+        "pagesRead": 97,
+        "pagesRemaining": 149,
         "percentagePerPage": 0.41,
         "isFinished": false
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 53 de 246",
-        "progressText": "22%",
-        "progressBar": "██░░░░░░░░",
+        "pageText": "Página 97 de 246",
+        "progressText": "39%",
+        "progressBar": "████░░░░░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-02T11:10:14.592422+00:00",
+    "updatedAt": "2026-12-03T13:30:55.199401+00:00",
     "quote": {
-        "id": "42725802-a031-80bf-9743-e0989b12b31a",
-        "text": "La muerte resulta contundente cuando se vuelve ausencia de lo cotidiano y de los momentos que añoras seguir compartiendo",
-        "display": "“La muerte resulta contundente\ncuando se vuelve ausencia de lo\ncotidiano y de los momentos que\nañoras seguir compartiendo”",
-        "fontSize": 16,
-        "page": 18,
-        "pageDisplay": "Pág. 18",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "42b25802-a031-80a4-959b-e864e2a57f4a",
+        "text": "Y es que a veces es mejor morir de un balazo certero que astillado por la culpa",
+        "display": "“Y es que a veces es mejor morir\nde un balazo certero que astillado\npor la culpa”",
+        "fontSize": 17,
+        "page": 82,
+        "pageDisplay": "Pág. 82",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
-        "total": 1,
-        "favorites": 0
+        "total": 5,
+        "favorites": 2
     }
 }
