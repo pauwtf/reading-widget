@@ -24,16 +24,16 @@
         "progressBar": "████░░░░░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-06T13:14:58.938978+00:00",
+    "updatedAt": "2026-12-06T21:21:59.322068+00:00",
     "quote": {
-        "id": "42725802-a031-80bf-9743-e0989b12b31a",
-        "text": "La muerte resulta contundente cuando se vuelve ausencia de lo cotidiano y de los momentos que añoras seguir compartiendo",
-        "display": "“La muerte resulta contundente\ncuando se vuelve ausencia de lo\ncotidiano y de los momentos que\nañoras seguir compartiendo”",
-        "fontSize": 16,
-        "page": 18,
-        "pageDisplay": "Pág. 18",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "42b25802-a031-80a4-959b-e864e2a57f4a",
+        "text": "Y es que a veces es mejor morir de un balazo certero que astillado por la culpa",
+        "display": "“Y es que a veces es mejor morir\nde un balazo certero que astillado\npor la culpa”",
+        "fontSize": 17,
+        "page": 82,
+        "pageDisplay": "Pág. 82",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 5,
