@@ -24,14 +24,14 @@
         "progressBar": "████░░░░░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-06T03:58:28.126174+00:00",
+    "updatedAt": "2026-12-06T13:14:58.938978+00:00",
     "quote": {
-        "id": "42a25802-a031-80a1-812f-f6641d94aead",
-        "text": "Lo único que anhelamos es volver a casa. Aunque casa ya no exista.",
-        "display": "“Lo único que anhelamos es volver\na casa. Aunque casa ya no exista.”",
-        "fontSize": 18,
-        "page": 59,
-        "pageDisplay": "Pág. 59",
+        "id": "42725802-a031-80bf-9743-e0989b12b31a",
+        "text": "La muerte resulta contundente cuando se vuelve ausencia de lo cotidiano y de los momentos que añoras seguir compartiendo",
+        "display": "“La muerte resulta contundente\ncuando se vuelve ausencia de lo\ncotidiano y de los momentos que\nañoras seguir compartiendo”",
+        "fontSize": 16,
+        "page": 18,
+        "pageDisplay": "Pág. 18",
         "favorite": false,
         "favoriteIcon": ""
     },
