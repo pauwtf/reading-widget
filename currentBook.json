@@ -24,16 +24,16 @@
         "progressBar": "███████░░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-08T14:07:17.760750+00:00",
+    "updatedAt": "2026-12-09T00:45:33.764928+00:00",
     "quote": {
-        "id": "42a25802-a031-80a1-812f-f6641d94aead",
-        "text": "Lo único que anhelamos es volver a casa. Aunque casa ya no exista.",
-        "display": "“Lo único que anhelamos es volver\na casa. Aunque casa ya no exista.”",
-        "fontSize": 18,
-        "page": 59,
-        "pageDisplay": "Pág. 59",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "42a25802-a031-807c-a7ef-f52ca0c8206b",
+        "text": "Atreverse a sobrevivir es un enorme acto de valentía, muchas veces es más fácil rendirse",
+        "display": "“Atreverse a sobrevivir es un\nenorme acto de valentía, muchas\nveces es más fácil rendirse”",
+        "fontSize": 17,
+        "page": 13,
+        "pageDisplay": "Pág. 13",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 5,
