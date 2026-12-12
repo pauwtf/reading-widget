@@ -24,16 +24,16 @@
         "progressBar": "████████░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-11T09:39:56.485471+00:00",
+    "updatedAt": "2026-12-12T02:52:58.208969+00:00",
     "quote": {
-        "id": "42a25802-a031-80a1-812f-f6641d94aead",
-        "text": "Lo único que anhelamos es volver a casa. Aunque casa ya no exista.",
-        "display": "“Lo único que anhelamos es volver\na casa. Aunque casa ya no exista.”",
-        "fontSize": 18,
-        "page": 59,
-        "pageDisplay": "Pág. 59",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "42b25802-a031-80a4-959b-e864e2a57f4a",
+        "text": "Y es que a veces es mejor morir de un balazo certero que astillado por la culpa",
+        "display": "“Y es que a veces es mejor morir\nde un balazo certero que astillado\npor la culpa”",
+        "fontSize": 17,
+        "page": 82,
+        "pageDisplay": "Pág. 82",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 5,
