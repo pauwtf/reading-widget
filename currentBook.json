@@ -7,36 +7,36 @@
     "genre": "Drama",
     "displayGenre": "Drama",
     "cover": "https://images.cdn3.buscalibre.com/fit-in/360x360/63/30/6330e8285c3c2898443ae5928d8587e9.jpg",
-    "currentPage": 151,
+    "currentPage": 194,
     "totalPages": 194,
-    "progress": 78,
-    "progressValue": 0.78,
+    "progress": 100,
+    "progressValue": 1.0,
     "reading": {
-        "pagesRead": 151,
-        "pagesRemaining": 43,
+        "pagesRead": 194,
+        "pagesRemaining": 0,
         "percentagePerPage": 0.52,
-        "isFinished": false
+        "isFinished": true
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 151 de 194",
-        "progressText": "78%",
-        "progressBar": "████████░░",
-        "status": "Leyendo"
+        "pageText": "Página 194 de 194",
+        "progressText": "100%",
+        "progressBar": "██████████",
+        "status": "Terminado"
     },
-    "updatedAt": "2026-12-13T23:01:38.519607+00:00",
+    "updatedAt": "2026-12-14T10:46:48.136273+00:00",
     "quote": {
-        "id": "43225802-a031-8094-a651-d77b06e4b588",
-        "text": "Las estupideces que dicen los estúpidos ",
-        "display": "“Las estupideces que dicen los\nestúpidos”",
-        "fontSize": 19,
-        "page": 127,
-        "pageDisplay": "Pág. 127",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "43625802-a031-80a6-9d96-d222f1ebff95",
+        "text": "No sé si ya dije que fue un año de mierds",
+        "display": "“No sé si ya dije que fue un año de\nmierds”",
+        "fontSize": 18,
+        "page": 194,
+        "pageDisplay": "Pág. 194",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
-        "total": 5,
-        "favorites": 2
+        "total": 7,
+        "favorites": 3
     }
 }
