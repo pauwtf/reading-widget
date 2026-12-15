@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-14T10:46:48.136273+00:00",
+    "updatedAt": "2026-12-15T08:25:37.343399+00:00",
     "quote": {
-        "id": "43625802-a031-80a6-9d96-d222f1ebff95",
-        "text": "No sé si ya dije que fue un año de mierds",
-        "display": "“No sé si ya dije que fue un año de\nmierds”",
-        "fontSize": 18,
-        "page": 194,
-        "pageDisplay": "Pág. 194",
-        "favorite": true,
-        "favoriteIcon": "♥"
+        "id": "43625802-a031-8087-92c3-d37185c53e1d",
+        "text": "La memoria siempre traiciona, es una aliada del olvido, una aliada de la muerte",
+        "display": "“La memoria siempre traiciona, es\nuna aliada del olvido, una aliada\nde la muerte”",
+        "fontSize": 17,
+        "page": 189,
+        "pageDisplay": "Pág. 189",
+        "favorite": false,
+        "favoriteIcon": ""
     },
     "quoteStats": {
         "total": 7,
