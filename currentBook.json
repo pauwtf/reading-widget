@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-16T03:53:17.529187+00:00",
+    "updatedAt": "2026-12-16T15:13:57.082615+00:00",
     "quote": {
-        "id": "43225802-a031-8096-ba63-f91d507c3e4e",
-        "text": "El mundo, el país, mi ciudad, todo es una mierda",
-        "display": "“El mundo, el país, mi ciudad,\ntodo es una mierda”",
+        "id": "3b225802-a031-8010-8ffc-e9aa5675186e",
+        "text": "Viajar es conocer idiotas que hablan otras lenguas",
+        "display": "“Viajar es conocer idiotas que\nhablan otras lenguas”",
         "fontSize": 19,
-        "page": 130,
-        "pageDisplay": "Pág. 130",
-        "favorite": false,
-        "favoriteIcon": ""
+        "page": 13,
+        "pageDisplay": "Pág. 13",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 7,
