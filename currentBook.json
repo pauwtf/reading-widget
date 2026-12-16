@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-16T15:13:57.082615+00:00",
+    "updatedAt": "2026-12-16T22:40:05.603130+00:00",
     "quote": {
-        "id": "3b225802-a031-8010-8ffc-e9aa5675186e",
-        "text": "Viajar es conocer idiotas que hablan otras lenguas",
-        "display": "“Viajar es conocer idiotas que\nhablan otras lenguas”",
-        "fontSize": 19,
-        "page": 13,
-        "pageDisplay": "Pág. 13",
-        "favorite": true,
-        "favoriteIcon": "♥"
+        "id": "43625802-a031-8087-92c3-d37185c53e1d",
+        "text": "La memoria siempre traiciona, es una aliada del olvido, una aliada de la muerte",
+        "display": "“La memoria siempre traiciona, es\nuna aliada del olvido, una aliada\nde la muerte”",
+        "fontSize": 17,
+        "page": 189,
+        "pageDisplay": "Pág. 189",
+        "favorite": false,
+        "favoriteIcon": ""
     },
     "quoteStats": {
         "total": 7,
