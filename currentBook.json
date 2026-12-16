@@ -24,14 +24,14 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-15T08:25:37.343399+00:00",
+    "updatedAt": "2026-12-16T03:53:17.529187+00:00",
     "quote": {
-        "id": "43625802-a031-8087-92c3-d37185c53e1d",
-        "text": "La memoria siempre traiciona, es una aliada del olvido, una aliada de la muerte",
-        "display": "“La memoria siempre traiciona, es\nuna aliada del olvido, una aliada\nde la muerte”",
-        "fontSize": 17,
-        "page": 189,
-        "pageDisplay": "Pág. 189",
+        "id": "43225802-a031-8096-ba63-f91d507c3e4e",
+        "text": "El mundo, el país, mi ciudad, todo es una mierda",
+        "display": "“El mundo, el país, mi ciudad,\ntodo es una mierda”",
+        "fontSize": 19,
+        "page": 130,
+        "pageDisplay": "Pág. 130",
         "favorite": false,
         "favoriteIcon": ""
     },
