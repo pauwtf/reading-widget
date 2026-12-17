@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-17T09:29:46.437464+00:00",
+    "updatedAt": "2026-12-17T16:00:05.077156+00:00",
     "quote": {
-        "id": "43625802-a031-80a6-9d96-d222f1ebff95",
-        "text": "No sé si ya dije que fue un año de mierds",
-        "display": "“No sé si ya dije que fue un año de\nmierds”",
-        "fontSize": 18,
-        "page": 194,
-        "pageDisplay": "Pág. 194",
-        "favorite": true,
-        "favoriteIcon": "♥"
+        "id": "43225802-a031-8096-ba63-f91d507c3e4e",
+        "text": "El mundo, el país, mi ciudad, todo es una mierda",
+        "display": "“El mundo, el país, mi ciudad,\ntodo es una mierda”",
+        "fontSize": 19,
+        "page": 130,
+        "pageDisplay": "Pág. 130",
+        "favorite": false,
+        "favoriteIcon": ""
     },
     "quoteStats": {
         "total": 7,
