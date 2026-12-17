@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-17T16:00:05.077156+00:00",
+    "updatedAt": "2026-12-17T20:30:28.232807+00:00",
     "quote": {
-        "id": "43225802-a031-8096-ba63-f91d507c3e4e",
-        "text": "El mundo, el país, mi ciudad, todo es una mierda",
-        "display": "“El mundo, el país, mi ciudad,\ntodo es una mierda”",
-        "fontSize": 19,
-        "page": 130,
-        "pageDisplay": "Pág. 130",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "43225802-a031-80f5-b435-e26f1835b224",
+        "text": "¿Dondé deje la vida?",
+        "display": "“¿Dondé deje la vida?”",
+        "fontSize": 20,
+        "page": 135,
+        "pageDisplay": "Pág. 135",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 7,
