@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-17T02:51:30.140613+00:00",
+    "updatedAt": "2026-12-17T09:29:46.437464+00:00",
     "quote": {
-        "id": "43225802-a031-8094-a651-d77b06e4b588",
-        "text": "Las estupideces que dicen los estúpidos ",
-        "display": "“Las estupideces que dicen los\nestúpidos”",
-        "fontSize": 19,
-        "page": 127,
-        "pageDisplay": "Pág. 127",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "43625802-a031-80a6-9d96-d222f1ebff95",
+        "text": "No sé si ya dije que fue un año de mierds",
+        "display": "“No sé si ya dije que fue un año de\nmierds”",
+        "fontSize": 18,
+        "page": 194,
+        "pageDisplay": "Pág. 194",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 7,
