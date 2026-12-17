@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-17T20:30:28.232807+00:00",
+    "updatedAt": "2026-12-17T23:54:49.549534+00:00",
     "quote": {
-        "id": "43225802-a031-80f5-b435-e26f1835b224",
-        "text": "¿Dondé deje la vida?",
-        "display": "“¿Dondé deje la vida?”",
-        "fontSize": 20,
-        "page": 135,
-        "pageDisplay": "Pág. 135",
-        "favorite": true,
-        "favoriteIcon": "♥"
+        "id": "42a25802-a031-805e-8e4c-d6ef7ee428e9",
+        "text": "La política es como el mar, separa a las personas y deja mal sabor de boca",
+        "display": "“La política es como el mar,\nsepara a las personas y deja mal\nsabor de boca”",
+        "fontSize": 17,
+        "page": 73,
+        "pageDisplay": "Pág. 73",
+        "favorite": false,
+        "favoriteIcon": ""
     },
     "quoteStats": {
         "total": 7,
