@@ -24,16 +24,16 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-17T23:54:49.549534+00:00",
+    "updatedAt": "2026-12-18T04:51:35.093940+00:00",
     "quote": {
-        "id": "42a25802-a031-805e-8e4c-d6ef7ee428e9",
-        "text": "La política es como el mar, separa a las personas y deja mal sabor de boca",
-        "display": "“La política es como el mar,\nsepara a las personas y deja mal\nsabor de boca”",
-        "fontSize": 17,
-        "page": 73,
-        "pageDisplay": "Pág. 73",
-        "favorite": false,
-        "favoriteIcon": ""
+        "id": "3b225802-a031-8010-8ffc-e9aa5675186e",
+        "text": "Viajar es conocer idiotas que hablan otras lenguas",
+        "display": "“Viajar es conocer idiotas que\nhablan otras lenguas”",
+        "fontSize": 19,
+        "page": 13,
+        "pageDisplay": "Pág. 13",
+        "favorite": true,
+        "favoriteIcon": "♥"
     },
     "quoteStats": {
         "total": 7,
