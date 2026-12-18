@@ -1,42 +1,33 @@
 {
-    "bookId": "3b125802-a031-8065-b9f0-f8f986ce04aa",
-    "title": "Nos Acompañan Los Muertos",
-    "titleDisplay": "Nos Acompañan\nLos Muertos",
-    "author": "Rafael Perez Gay",
-    "displayAuthor": "— Rafael Perez Gay",
+    "bookId": "42a25802-a031-8058-b1d9-de1390204f1b",
+    "title": "Mejor la Ausencia",
+    "titleDisplay": "Mejor\nla Ausencia",
+    "author": "Edurne Portela",
+    "displayAuthor": "— Edurne Portela",
     "genre": "Drama",
     "displayGenre": "Drama",
-    "cover": "https://images.cdn3.buscalibre.com/fit-in/360x360/63/30/6330e8285c3c2898443ae5928d8587e9.jpg",
-    "currentPage": 194,
-    "totalPages": 194,
-    "progress": 100,
-    "progressValue": 1.0,
+    "cover": "",
+    "currentPage": 159,
+    "totalPages": 268,
+    "progress": 59,
+    "progressValue": 0.59,
     "reading": {
-        "pagesRead": 194,
-        "pagesRemaining": 0,
-        "percentagePerPage": 0.52,
-        "isFinished": true
+        "pagesRead": 159,
+        "pagesRemaining": 109,
+        "percentagePerPage": 0.37,
+        "isFinished": false
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 194 de 194",
-        "progressText": "100%",
-        "progressBar": "██████████",
-        "status": "Terminado"
+        "pageText": "Página 159 de 268",
+        "progressText": "59%",
+        "progressBar": "██████░░░░",
+        "status": "Leyendo"
     },
-    "updatedAt": "2026-12-18T04:51:35.093940+00:00",
-    "quote": {
-        "id": "3b225802-a031-8010-8ffc-e9aa5675186e",
-        "text": "Viajar es conocer idiotas que hablan otras lenguas",
-        "display": "“Viajar es conocer idiotas que\nhablan otras lenguas”",
-        "fontSize": 19,
-        "page": 13,
-        "pageDisplay": "Pág. 13",
-        "favorite": true,
-        "favoriteIcon": "♥"
-    },
+    "updatedAt": "2026-12-18T11:02:53.536002+00:00",
+    "quote": null,
     "quoteStats": {
-        "total": 7,
-        "favorites": 3
+        "total": 0,
+        "favorites": 0
     }
 }
