@@ -7,24 +7,24 @@
     "genre": "Drama",
     "displayGenre": "Drama",
     "cover": "",
-    "currentPage": 159,
+    "currentPage": 220,
     "totalPages": 268,
-    "progress": 59,
-    "progressValue": 0.59,
+    "progress": 82,
+    "progressValue": 0.82,
     "reading": {
-        "pagesRead": 159,
-        "pagesRemaining": 109,
+        "pagesRead": 220,
+        "pagesRemaining": 48,
         "percentagePerPage": 0.37,
         "isFinished": false
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 159 de 268",
-        "progressText": "59%",
-        "progressBar": "██████░░░░",
+        "pageText": "Página 220 de 268",
+        "progressText": "82%",
+        "progressBar": "████████░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-22T03:48:29.879684+00:00",
+    "updatedAt": "2026-12-22T11:14:13.938073+00:00",
     "quote": null,
     "quoteStats": {
         "total": 0,
