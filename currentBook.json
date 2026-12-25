@@ -1,33 +1,42 @@
 {
-    "bookId": "42a25802-a031-8058-b1d9-de1390204f1b",
-    "title": "Mejor la Ausencia",
-    "titleDisplay": "Mejor\nla Ausencia",
-    "author": "Edurne Portela",
-    "displayAuthor": "— Edurne Portela",
+    "bookId": "3a025802-a031-8048-84bf-d9cc60c928ae",
+    "title": "La Campana de Cristal",
+    "titleDisplay": "La Campana\nde Cristal",
+    "author": "Sylvia Plath",
+    "displayAuthor": "— Sylvia Plath",
     "genre": "Drama",
     "displayGenre": "Drama",
-    "cover": "",
-    "currentPage": 220,
-    "totalPages": 268,
-    "progress": 82,
-    "progressValue": 0.82,
+    "cover": "https://covers.openlibrary.org/b/id/15227278-L.jpg",
+    "currentPage": 311,
+    "totalPages": 311,
+    "progress": 100,
+    "progressValue": 1.0,
     "reading": {
-        "pagesRead": 220,
-        "pagesRemaining": 48,
-        "percentagePerPage": 0.37,
-        "isFinished": false
+        "pagesRead": 311,
+        "pagesRemaining": 0,
+        "percentagePerPage": 0.32,
+        "isFinished": true
     },
     "display": {
         "titleFontSize": 50,
-        "pageText": "Página 220 de 268",
-        "progressText": "82%",
-        "progressBar": "████████░░",
-        "status": "Leyendo"
+        "pageText": "Página 311 de 311",
+        "progressText": "100%",
+        "progressBar": "██████████",
+        "status": "Terminado"
     },
-    "updatedAt": "2026-12-25T16:52:39.538055+00:00",
-    "quote": null,
+    "updatedAt": "2026-12-25T21:53:38.621021+00:00",
+    "quote": {
+        "id": "41e25802-a031-80ea-8aea-d96ab456e5d7",
+        "text": "Cuanto más desahuciado estabas, más te escondían",
+        "display": "“Cuanto más desahuciado estabas,\nmás te escondían”",
+        "fontSize": 18,
+        "page": 204,
+        "pageDisplay": "Pág. 204",
+        "favorite": false,
+        "favoriteIcon": ""
+    },
     "quoteStats": {
-        "total": 0,
-        "favorites": 0
+        "total": 6,
+        "favorites": 4
     }
 }
