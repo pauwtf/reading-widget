@@ -24,14 +24,14 @@
         "progressBar": "██████████",
         "status": "Terminado"
     },
-    "updatedAt": "2026-12-29T02:34:16.213379+00:00",
+    "updatedAt": "2026-12-29T10:04:21.868376+00:00",
     "quote": {
-        "id": "3f025802-a031-8059-8962-d6fc0f23ff10",
-        "text": "Trabajaba como trabajaba solo para ocultar que tenía roto el corazón",
-        "display": "“Trabajaba como trabajaba solo\npara ocultar que tenía roto el\ncorazón”",
-        "fontSize": 17,
-        "page": 97,
-        "pageDisplay": "Pág. 97",
+        "id": "42125802-a031-80d6-a874-c65210e3b111",
+        "text": "El ataúd descollaba entre la blancura nívea de flores, la sombra negra de algo que no estaba allí",
+        "display": "“El ataúd descollaba entre la\nblancura nívea de flores, la\nsombra negra de algo que no\nestaba allí”",
+        "fontSize": 16,
+        "page": 309,
+        "pageDisplay": "Pág. 309",
         "favorite": true,
         "favoriteIcon": "♥"
     },
