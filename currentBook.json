@@ -7,24 +7,24 @@
     "genre": "Ficcion",
     "displayGenre": "Ficcion",
     "cover": "",
-    "currentPage": 41,
+    "currentPage": 53,
     "totalPages": 156,
-    "progress": 26,
-    "progressValue": 0.26,
+    "progress": 34,
+    "progressValue": 0.34,
     "reading": {
-        "pagesRead": 41,
-        "pagesRemaining": 115,
+        "pagesRead": 53,
+        "pagesRemaining": 103,
         "percentagePerPage": 0.64,
         "isFinished": false
     },
     "display": {
         "titleFontSize": 47,
-        "pageText": "Página 41 de 156",
-        "progressText": "26%",
+        "pageText": "Página 53 de 156",
+        "progressText": "34%",
         "progressBar": "███░░░░░░░",
         "status": "Leyendo"
     },
-    "updatedAt": "2026-12-31T14:56:07.768423+00:00",
+    "updatedAt": "2026-12-31T21:17:31.910550+00:00",
     "quote": null,
     "quoteStats": {
         "total": 0,
